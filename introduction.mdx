@@ -1,0 +1,101 @@
+---
+title: Introduction
+description: Overview of Net Endeavours and its core capabilities
+---
+
+## Getting Started
+
+Net Endeavours provides a comprehensive documentation space where you can organize and manage all your project documentation efficiently. Whether you're building APIs, maintaining code repositories, or documenting workflows, our platform offers intuitive tools to create, structure, and share your docs seamlessly. Discover how Net Endeavours simplifies documentation management with powerful features designed for developers and teams.
+
+<Columns cols={3}>
+  <Card title="Quick Setup" icon="zap" href="/configuration">
+    Get started in minutes with our guided setup process and basic configuration options.
+  </Card>
+  <Card title="Project Management" icon="folder" href="/managing-projects">
+    Learn how to organize and manage multiple documentation projects within your workspace.
+  </Card>
+  <Card title="Integrations" icon="plug" href="/integrations">
+    Connect Net Endeavours with your favorite tools and platforms for enhanced workflows.
+  </Card>
+</Columns>
+
+## Key Features
+
+<Tabs>
+  <Tab title="Organization" icon="layers">
+    Net Endeavours allows you to structure your documentation hierarchically, making it easy to navigate complex projects. Use folders, tags, and categories to keep everything organized.
+
+    <Callout kind="info">Tip: Start by creating a folder structure that mirrors your project hierarchy.</Callout>
+
+    <Steps>
+      <Step title="Create Folders" icon="folder">
+        Organize your docs into logical folders.
+      </Step>
+      <Step title="Add Tags" icon="tag">
+        Apply tags for better searchability.
+      </Step>
+      <Step title="Set Permissions" icon="lock">
+        Control who can view or edit your docs.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Collaboration" icon="users">
+    Collaborate with your team in real-time. Share drafts, review changes, and maintain version history.
+
+    <Expandable title="Version Control" default-open="false">
+      Track changes and revert to previous versions when needed.
+    </Expandable>
+
+    <ExpandableGroup>
+      <Expandable title="Real-time Editing" default-open="true">
+        Multiple users can edit documents simultaneously.
+      </Expandable>
+      <Expandable title="Comment System" default-open="false">
+        Leave comments and feedback directly on documents.
+      </Expandable>
+    </ExpandableGroup>
+  </Tab>
+</Tabs>
+
+<Callout kind="success">With Net Endeavours, documentation becomes a collaborative, living asset that grows with your project.</Callout>
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  // Example: Initialize Net Endeavours client
+const client = new NetEndeavours({
+  apiKey: 'your-api-key',
+  projectId: 'project-123'
+});
+  ```
+  ```python
+from net_endeavours import Client
+
+client = Client(api_key='your-api-key', project_id='project-123')
+  ```
+</CodeGroup>
+
+## Benefits
+
+Net Endeavours streamlines documentation processes, reducing the time spent on manual organization and increasing team productivity. Our platform supports multiple formats, including Markdown, and integrates with popular version control systems like Git.
+
+| Feature | Benefit |
+|---------|--------|
+| Hierarchical Organization | Easy navigation |
+| Real-time Collaboration | Faster feedback cycles |
+| Version Control | Track changes over time |
+| Multi-format Support | Flexibility in content creation |
+
+<Update label="2024-10-15" description="v2.0.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Introduced advanced search with filters
+- Added support for custom themes
+- Implemented API documentation generation
+
+## Improvements
+
+- Enhanced performance for large projects
+- Improved mobile responsiveness
+
+</Update>

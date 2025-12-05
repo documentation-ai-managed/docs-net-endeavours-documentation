@@ -1,0 +1,85 @@
+---
+title: Integrations
+description: Connect Net Endeavours with external tools and platforms
+---
+
+## Supported Integrations
+
+Net Endeavours integrates with popular development tools to streamline your workflow.
+
+<Columns cols={3}>
+  <Card title="GitHub" icon="github" href="#github">
+    Sync repositories and pull requests.
+  </Card>
+  <Card title="Slack" icon="message-square" href="#slack">
+    Receive notifications in Slack channels.
+  </Card>
+  <Card title="Jira" icon="check-square" href="#jira">
+    Link documentation to Jira issues.
+  </Card>
+</Columns>
+
+<Tabs>
+  <Tab title="GitHub Integration" icon="github">
+    <Steps>
+      <Step title="Install App" icon="download">
+        Install the Net Endeavours GitHub app.
+      </Step>
+      <Step title="Configure Repository" icon="settings">
+        Connect your GitHub repository.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Slack Integration" icon="message-square">
+    <Expandable title="Webhook Setup" default-open="true">
+      Configure webhooks to send notifications to Slack.
+    </Expandable>
+  </Tab>
+</Tabs>
+
+<Callout kind="info">Integrations require appropriate permissions in both Net Endeavours and the external service.</Callout>
+
+<CodeGroup tabs="Webhook,API">
+  ```json
+  {
+    "event": "doc_updated",
+    "project": "api-docs",
+    "url": "https://netendeavours.com/projects/api-docs"
+  }
+  ```
+  ```javascript
+  const integration = await client.integrations.create({
+    type: 'github',
+    config: {
+      repo: 'myorg/myrepo',
+      token: process.env.GITHUB_TOKEN
+    }
+  });
+  ```
+</CodeGroup>
+
+<ExpandableGroup>
+  <Expandable title="Custom Webhooks" default-open="false">
+    Create custom webhook endpoints for advanced integrations.
+  </Expandable>
+  <Expandable title="API Access" default-open="false">
+    Use our REST API for programmatic integrations.
+  </Expandable>
+</ExpandableGroup>
+
+## Integration Benefits
+
+| Integration | Benefit |
+|-------------|---------|
+| GitHub | Automatic documentation updates |
+| Slack | Real-time notifications |
+| Jira | Issue tracking linkage |
+
+<Update label="2024-08-10" description="v1.0.0" tags={["integration", "feature"]}>
+
+## New Features
+
+- Added GitHub repository integration
+- Introduced Slack notifications
+
+</Update>

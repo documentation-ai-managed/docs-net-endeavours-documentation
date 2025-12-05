@@ -1,0 +1,86 @@
+---
+title: Configuration
+description: Learn how to configure Net Endeavours for your documentation needs
+---
+
+## Basic Configuration
+
+Configuring Net Endeavours is straightforward and can be done through our web interface or API. Start by setting up your workspace and then customize settings to match your team's workflow.
+
+<Steps>
+  <Step title="Create Workspace" icon="plus">
+    Sign up and create your first workspace.
+  </Step>
+  <Step title="Set Preferences" icon="settings">
+    Configure default settings like language and theme.
+  </Step>
+  <Step title="Invite Team" icon="users">
+    Add team members and assign roles.
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="Web Interface" icon="monitor">
+    Use the dashboard to configure settings visually.
+
+    <Expandable title="Theme Settings" default-open="false">
+      Choose between light and dark modes.
+    </Expandable>
+  </Tab>
+  <Tab title="API" icon="code">
+    Automate configuration with our REST API.
+
+    <CodeGroup tabs="cURL,JavaScript">
+      ```bash
+      curl -X PUT https://api.netendeavours.com/v1/config \
+        -H "Authorization: Bearer YOUR_TOKEN" \
+        -d '{"theme": "dark", "language": "en"}'
+      ```
+      ```javascript
+const config = {
+  theme: 'dark',
+  language: 'en'
+};
+
+fetch('/api/config', {
+  method: 'PUT',
+  headers: {
+    'Authorization': `Bearer ${token}`,
+    'Content-Type': 'application/json'
+  },
+  body: JSON.stringify(config)
+});
+      ```
+    </CodeGroup>
+  </Tab>
+</Tabs>
+
+<Callout kind="alert">Remember to save your changes before navigating away from the configuration page.</Callout>
+
+<ExpandableGroup>
+  <Expandable title="Advanced Settings" default-open="false">
+    Customize permissions, integrations, and notifications.
+  </Expandable>
+  <Expandable title="Backup Options" default-open="false">
+    Set up automatic backups for your documentation.
+  </Expandable>
+</ExpandableGroup>
+
+## Security Configuration
+
+Secure your documentation with role-based access control and encryption options.
+
+| Setting | Description |
+|---------|-------------|
+| Two-Factor Auth | Enable 2FA for enhanced security |
+| API Keys | Manage access tokens |
+| Audit Logs | Track user activities |
+
+<Update label="2024-09-20" description="v1.5.0" tags={["security", "feature"]}>
+
+## New Features
+
+- Added two-factor authentication
+- Introduced API key management
+
+</Update>

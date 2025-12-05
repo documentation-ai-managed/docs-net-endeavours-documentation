@@ -1,0 +1,74 @@
+---
+title: Managing Projects
+description: Best practices for organizing and managing documentation projects
+---
+
+## Project Organization
+
+Effective project management in Net Endeavours involves creating a clear structure that supports collaboration and scalability.
+
+<Columns cols={2}>
+  <Card title="Folder Structure" icon="folder" href="#folders">
+    Create hierarchical folders for better organization.
+  </Card>
+  <Card title="Tags and Labels" icon="tag" href="#tags">
+    Use tags to categorize and find content quickly.
+  </Card>
+</Columns>
+
+<Steps>
+  <Step title="Plan Structure" icon="target">
+    Outline your documentation hierarchy.
+  </Step>
+  <Step title="Create Projects" icon="plus">
+    Set up individual projects within your workspace.
+  </Step>
+  <Step title="Assign Roles" icon="users">
+    Define team member permissions.
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="Single Project" icon="file">
+    For small teams or simple documentation needs.
+  </Tab>
+  <Tab title="Multi-Project" icon="layers">
+    Manage multiple related projects efficiently.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">Use consistent naming conventions across projects for better discoverability.</Callout>
+
+<Expandable title="Migration Guide" default-open="false">
+  Learn how to import existing documentation from other platforms.
+</Expandable>
+
+<CodeGroup tabs="Markdown,JSON">
+  ```markdown
+  # Project Overview
+  
+  This project covers...
+  ```
+  ```json
+  {
+    "project": {
+      "name": "API Docs",
+      "description": "REST API documentation",
+      "tags": ["api", "rest"]
+    }
+  }
+  ```
+</CodeGroup>
+
+## Collaboration Features
+
+Net Endeavours supports real-time collaboration with features like comments, reviews, and version control.
+
+<ExpandableGroup>
+  <Expandable title="Review Process" default-open="true">
+    Set up approval workflows for documentation changes.
+  </Expandable>
+  <Expandable title="Notifications" default-open="false">
+    Get alerts for project updates and mentions.
+  </Expandable>
+</ExpandableGroup>
